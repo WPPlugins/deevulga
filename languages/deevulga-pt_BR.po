@@ -1,0 +1,74 @@
+# Tradução do plugin Deevulga para português do Brasil.
+msgid ""
+msgstr ""
+"Project-Id-Version: Deevulga 0.3.0\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Domain: deevulga\n"
+
+#. Description of the plugin
+msgid "Show ads from the Deevulga ad network with automatic in-post placement, a shortcode and a widget."
+msgstr "Exibe anúncios da rede Deevulga com inserção automática nos posts, shortcode e widget."
+
+msgid "Consent (LGPD)"
+msgstr "Consentimento (LGPD)"
+
+#. translators: %s: link to the Deevulga publisher dashboard
+msgid "Create your zones in the %s (Sites and zones) and paste their keys below. Keys start with z_."
+msgstr "Crie as zonas no %s (Sites e zonas) e cole as chaves abaixo. As chaves começam com z_."
+
+msgid "Deevulga publisher dashboard"
+msgstr "painel do publisher da Deevulga"
+
+msgid "Deevulga: ad zone"
+msgstr "Deevulga: zona de anúncio"
+
+msgid "Leave as is unless Deevulga support asks you to change it."
+msgstr "Não altere, a menos que o suporte da Deevulga peça."
+
+msgid "Network address"
+msgstr "Endereço da rede"
+
+msgid "Only show ads after the visitor answers the cookie banner"
+msgstr "Só exibir anúncios depois que o visitante responder ao banner de cookies"
+
+msgid "Paste the code (or the whole meta tag) shown in the dashboard when you add your site, save, and then click Verify in the dashboard. You can remove it after the site is verified."
+msgstr "Cole o código (ou a meta tag inteira) que aparece no painel ao cadastrar o site, salve e clique em Verificar no painel. Depois que o site for verificado, você pode apagar."
+
+msgid "Settings"
+msgstr "Configurações"
+
+msgid "Shows an ad zone from the Deevulga network."
+msgstr "Exibe uma zona de anúncio da rede Deevulga."
+
+msgid "Site verification code"
+msgstr "Código de verificação do site"
+
+#. translators: 1: shortcode example, 2: widget name
+msgid "You can also use the shortcode %1$s anywhere, or the widget \"%2$s\" in sidebars."
+msgstr "Você também pode usar o shortcode %1$s em qualquer lugar, ou o widget \"%2$s\" nas barras laterais."
+
+#. translators: 1: JavaScript call to accept, 2: JavaScript call to decline
+msgid "Your banner must call %1$s on accept and %2$s on decline. Consent plugins compatible with IAB TCF v2 work without code."
+msgstr "Seu banner deve chamar %1$s ao aceitar e %2$s ao recusar. Plugins de consentimento compatíveis com IAB TCF v2 funcionam sem código."
+
+msgid "Zone at the end of the post"
+msgstr "Zona no fim do post"
+
+msgid "Zone inside the post"
+msgstr "Zona dentro do post"
+
+msgid "Zone key (z_...)"
+msgstr "Chave da zona (z_...)"
+
+msgid "after paragraph"
+msgstr "depois do parágrafo"
+
+msgid "Backup ad code"
+msgstr "Código de reserva"
+
+msgid "Optional. Shown when the Deevulga network does not answer within 2 seconds, for example your AdSense ad unit. When there is no Deevulga ad, the backup set for each zone in the dashboard is used. Keep the AdSense loader script in your theme or in the AdSense plugin, not here."
+msgstr "Opcional. Aparece quando a rede da Deevulga não responde em até 2 segundos, por exemplo o seu bloco de anúncio do AdSense. Quando não há anúncio da Deevulga, vale a reserva configurada em cada zona no painel. Deixe o script de carregamento do AdSense no tema ou no plugin do AdSense, não aqui."
